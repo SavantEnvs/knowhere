@@ -1,0 +1,8 @@
+project: savantenvs/knowhere
+target: fuzz_deserialize_binary
+cmds:
+  - cmd: /mayhem/fuzz_deserialize_binary
+    libfuzzer: true
+    timeout: 5
+    testsuite:
+      - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
